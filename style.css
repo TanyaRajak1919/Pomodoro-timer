@@ -1,0 +1,16 @@
+body{
+    background:#f4f4f4;
+    text-align:center;
+    margin-top:100px;
+}
+.container{
+    background:lightblue;
+    padding:30px;
+    width:300px;
+    margin:auto;
+    border-radius:10px;
+}
+button{
+    padding:10px 20 px;
+    margin:5px;
+}
